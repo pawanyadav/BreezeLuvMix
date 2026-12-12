@@ -1,4 +1,4 @@
-# BreezeLuvMix v1.0
+# BreezeLuvMix
 
 The first official release of BreezeLuvMix, a customized icon theme designed for KDE Plasma and Linux desktops.
 
