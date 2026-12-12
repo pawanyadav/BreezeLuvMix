@@ -3,6 +3,7 @@
 The first official release of BreezeLuvMix, a customized icon theme designed for KDE Plasma and Linux desktops.
 
 ### Highlights
+<img width="1920" height="1080" alt="Wallpaper" src="https://github.com/user-attachments/assets/45318561-0ca5-4f73-84ff-661fe7f41c25" />
 
 - Customized SVG icons
 - Modern and consistent icon design
