@@ -1,4 +1,5 @@
-<img width="1920" height="1080" alt="Wallpaper" src="https://github.com/user-attachments/assets/83d9344c-b64a-400c-a2c1-7267892895d9" />
+<img width="1920" height="1076" alt="screen" src="https://github.com/user-attachments/assets/4973df71-b05b-4c4a-aac6-a53868702b00" />
+
 
 Description:
 
