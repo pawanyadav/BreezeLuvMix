@@ -78,11 +78,7 @@
   <clipPath id="rounded-square-mask" clipPathUnits="userSpaceOnUse"><rect x="3" y="3" width="56" height="56" rx="10.5"/></clipPath></defs>
   <sodipodi:namedview id="namedview7" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="8.3306018" inkscape:cx="35.111509" inkscape:cy="52.337155" inkscape:window-width="1920" inkscape:window-height="994" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="svg7"/>
   <g clip-path="url(#rounded-square-mask)"><g transform="translate(-5.1666666667 0) scale(1.1666666667 1)"><g id="g2275" transform="translate(-952,-258)">
-    <rect x="959" y="261" width="48" height="56" rx="9" ry="10.5" style="fill:url(#paint539_linear_890_11)" id="path526"/><path d="m 967,277 c 0,-1.105 0.895,-2 2,-2 h 11 c 1.105,0 2,0.895 2,2 0,1.105 -0.895,2 -2,2 h -11 c -1.105,0 -2,-0.895 -2,-2 z" id="path527" style="fill:url(#paint540_linear_890_11)"/>
-    <path d="m 967,285 c 0,-1.105 0.895,-2 2,-2 h 28 c 1.105,0 2,0.895 2,2 0,1.105 -0.895,2 -2,2 h -28 c -1.105,0 -2,-0.895 -2,-2 z" id="path528" style="fill:url(#paint541_linear_890_11)"/>
-    <path d="m 967,293 c 0,-1.105 0.895,-2 2,-2 h 28 c 1.105,0 2,0.895 2,2 0,1.105 -0.895,2 -2,2 h -28 c -1.105,0 -2,-0.895 -2,-2 z" id="path529" style="fill:url(#paint542_linear_890_11)"/>
-    <path d="m 967,301 c 0,-1.105 0.895,-2 2,-2 h 19 c 1.105,0 2,0.895 2,2 0,1.105 -0.895,2 -2,2 h -19 c -1.105,0 -2,-0.895 -2,-2 z" id="path530" style="fill:url(#paint543_linear_890_11)"/>
-    <path d="m 993,261 h 8 c 3.31,0 6,2.686 6,6 v 8 h -6 c -4.418,0 -8,-3.582 -8,-8 z" id="path531" style="fill:url(#paint544_linear_890_11)"/>
+    <rect x="959" y="261" width="48" height="56" rx="9" ry="10.5" style="fill:url(#paint539_linear_890_11)" id="path526"/><g fill="#f4f0ff"><path d="M970 282 V290 C970 297 996 297 996 290 V282 C990 288 976 288 970 282Z"/><path d="M970 294 V301 C970 308 996 308 996 301 V294 C990 300 976 300 970 294Z"/><ellipse cx="983" cy="279" rx="13" ry="6" fill="#d8c7ff"/></g><path d="m 993,261 h 8 c 3.31,0 6,2.686 6,6 v 8 h -6 c -4.418,0 -8,-3.582 -8,-8 z" id="path531" style="fill:url(#paint544_linear_890_11)"/>
     <path d="m 993,269 v -8 l 14,14 h -8 c -3.314,0 -6,-2.686 -6,-6 z" id="path532" style="fill:url(#paint545_linear_890_11)"/>
   </g>
 </g></g></svg>
